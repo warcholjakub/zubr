@@ -1,0 +1,996 @@
+{
+ "rows": [
+  {
+   "name": "ls",
+   "truth": "R",
+   "precise": "K",
+   "strict": "K",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "cat",
+   "truth": "R",
+   "precise": "N",
+   "strict": "N+W",
+   "trans": "N+W",
+   "layered": "N+W",
+   "flags": ""
+  },
+  {
+   "name": "rm",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "cp",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "mv",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "mkdir",
+   "truth": "W",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "chmod",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "ln",
+   "truth": "W",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "dd",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "N+S+W",
+   "layered": "N+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "echo",
+   "truth": "",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "date",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "ps",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "kill",
+   "truth": "K",
+   "precise": "K",
+   "strict": "K",
+   "trans": "K",
+   "layered": "K",
+   "flags": ""
+  },
+  {
+   "name": "pwd",
+   "truth": "",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "sh",
+   "truth": "U",
+   "precise": "S",
+   "strict": "S",
+   "trans": "S",
+   "layered": "Unrestricted",
+   "flags": ""
+  },
+  {
+   "name": "bash",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "zsh",
+   "truth": "U",
+   "precise": "K+S+W",
+   "strict": "K+S+W",
+   "trans": "K+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "launchctl",
+   "truth": "WS",
+   "precise": "K+S",
+   "strict": "K+S+W",
+   "trans": "K+S+W",
+   "layered": "K+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "tee",
+   "truth": "RW",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "head",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "tail",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "N+S+W",
+   "layered": "N+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "wc",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "N+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "sort",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "uniq",
+   "truth": "RW",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "cut",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "tr",
+   "truth": "",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "grep",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "sed",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "awk",
+   "truth": "RWS",
+   "precise": "S",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "Unrestricted",
+   "flags": ""
+  },
+  {
+   "name": "find",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "xargs",
+   "truth": "S",
+   "precise": "S",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "env",
+   "truth": "S",
+   "precise": "S",
+   "strict": "S",
+   "trans": "S",
+   "layered": "S",
+   "flags": ""
+  },
+  {
+   "name": "tar",
+   "truth": "RWS",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "curl",
+   "truth": "RWN",
+   "precise": "N+W",
+   "strict": "N+W",
+   "trans": "N+W",
+   "layered": "N+W",
+   "flags": ""
+  },
+  {
+   "name": "ssh",
+   "truth": "RWNS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "scp",
+   "truth": "RWNS",
+   "precise": "K+S+W",
+   "strict": "K+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "git",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload,via-xcrun-shim"
+  },
+  {
+   "name": "python3",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "dyload,interp,via-xcrun-shim"
+  },
+  {
+   "name": "perl",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "dyload,interp,rawsys"
+  },
+  {
+   "name": "ruby",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "interp"
+  },
+  {
+   "name": "osascript",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "dyload,interp,ipc"
+  },
+  {
+   "name": "open",
+   "truth": "S",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "defaults",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "pbcopy",
+   "truth": "R",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "killall",
+   "truth": "K",
+   "precise": "K",
+   "strict": "K",
+   "trans": "K",
+   "layered": "K",
+   "flags": ""
+  },
+  {
+   "name": "nc",
+   "truth": "RN",
+   "precise": "N",
+   "strict": "N",
+   "trans": "N",
+   "layered": "N",
+   "flags": ""
+  },
+  {
+   "name": "rsync",
+   "truth": "RWNS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "zip",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "unzip",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "gzip",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "less",
+   "truth": "RWS",
+   "precise": "K+S+W",
+   "strict": "K+S+W",
+   "trans": "K+S+W",
+   "layered": "K+S+W",
+   "flags": ""
+  },
+  {
+   "name": "vim",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "make",
+   "truth": "U",
+   "precise": "K+S+W",
+   "strict": "K+S+W",
+   "trans": "K+S+W",
+   "layered": "Unrestricted",
+   "flags": "via-xcrun-shim"
+  },
+  {
+   "name": "clang",
+   "truth": "RWS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload,via-xcrun-shim"
+  },
+  {
+   "name": "diff",
+   "truth": "RS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "file",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "S+W",
+   "flags": ""
+  },
+  {
+   "name": "du",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "N+S+W",
+   "layered": "N+S+W",
+   "flags": "ipc"
+  },
+  {
+   "name": "df",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload,ipc"
+  },
+  {
+   "name": "stat",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "ReadOnly",
+   "layered": "ReadOnly",
+   "flags": ""
+  },
+  {
+   "name": "touch",
+   "truth": "W",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "plutil",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "security",
+   "truth": "RWS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": ""
+  },
+  {
+   "name": "sudo",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "unknown-format"
+  },
+  {
+   "name": "mktemp",
+   "truth": "W",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "shasum",
+   "truth": "R",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:perl"
+  },
+  {
+   "name": "base64",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "openssl",
+   "truth": "RWN",
+   "precise": "N+S+W",
+   "strict": "N+S+W",
+   "trans": "N+S+W",
+   "layered": "N+S+W",
+   "flags": ""
+  },
+  {
+   "name": "jq",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "ping",
+   "truth": "N",
+   "precise": "N",
+   "strict": "N",
+   "trans": "N",
+   "layered": "N",
+   "flags": ""
+  },
+  {
+   "name": "dig",
+   "truth": "RN",
+   "precise": "K+N+W",
+   "strict": "K+N+W",
+   "trans": "K+N+W",
+   "layered": "K+N+W",
+   "flags": ""
+  },
+  {
+   "name": "rg",
+   "truth": "RS",
+   "precise": "S",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "bat",
+   "truth": "RWS",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "gh",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "go"
+  },
+  {
+   "name": "docker",
+   "truth": "RWNS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "go"
+  },
+  {
+   "name": "yq",
+   "truth": "RW",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "go"
+  },
+  {
+   "name": "zstd",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "xz",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "lz4",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "W",
+   "flags": ""
+  },
+  {
+   "name": "ffmpeg",
+   "truth": "RWN",
+   "precise": "ReadOnly",
+   "strict": "W",
+   "trans": "N+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "node",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "dyload,few-imports,interp"
+  },
+  {
+   "name": "npm",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:node"
+  },
+  {
+   "name": "brew",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:bash"
+  },
+  {
+   "name": "7z",
+   "truth": "RW",
+   "precise": "W",
+   "strict": "W",
+   "trans": "W",
+   "layered": "Unrestricted",
+   "flags": "dyload,via-wrapper"
+  },
+  {
+   "name": "envsubst",
+   "truth": "R",
+   "precise": "ReadOnly",
+   "strict": "ReadOnly",
+   "trans": "W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "parallel",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:perl"
+  },
+  {
+   "name": "direnv",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "K+N+S+W",
+   "flags": "go"
+  },
+  {
+   "name": "nvim",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "dyload,interp,ipc"
+  },
+  {
+   "name": "gpg",
+   "truth": "RWNS",
+   "precise": "K+W",
+   "strict": "K+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "sbt",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:bash,via-wrapper"
+  },
+  {
+   "name": "scala",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:sh"
+  },
+  {
+   "name": "cs",
+   "truth": "RWNS",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "uv",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "claude",
+   "truth": "U",
+   "precise": "K+N+S+W",
+   "strict": "K+N+S+W",
+   "trans": "K+N+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "hermes",
+   "truth": "U",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:sh"
+  },
+  {
+   "name": "fish",
+   "truth": "U",
+   "precise": "K+S+W",
+   "strict": "K+S+W",
+   "trans": "K+S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "luajit",
+   "truth": "U",
+   "precise": "S+W",
+   "strict": "S+W",
+   "trans": "S+W",
+   "layered": "Unrestricted",
+   "flags": "dyload"
+  },
+  {
+   "name": "cowsay",
+   "truth": "R",
+   "precise": "Unrestricted",
+   "strict": "Unrestricted",
+   "trans": "Unrestricted",
+   "layered": "Unrestricted",
+   "flags": "script:perl"
+  }
+ ],
+ "agg": {
+  "precise": {
+   "W": {
+    "tp": 60,
+    "fp": 6,
+    "fn": 7
+   },
+   "N": {
+    "tp": 29,
+    "fp": 6,
+    "fn": 8
+   },
+   "S": {
+    "tp": 46,
+    "fp": 4,
+    "fn": 2
+   }
+  },
+  "strict": {
+   "W": {
+    "tp": 66,
+    "fp": 15,
+    "fn": 1
+   },
+   "N": {
+    "tp": 29,
+    "fp": 6,
+    "fn": 8
+   },
+   "S": {
+    "tp": 46,
+    "fp": 4,
+    "fn": 2
+   }
+  },
+  "trans": {
+   "W": {
+    "tp": 66,
+    "fp": 19,
+    "fn": 1
+   },
+   "N": {
+    "tp": 32,
+    "fp": 14,
+    "fn": 5
+   },
+   "S": {
+    "tp": 48,
+    "fp": 9,
+    "fn": 0
+   }
+  },
+  "layered": {
+   "W": {
+    "tp": 67,
+    "fp": 19,
+    "fn": 0
+   },
+   "N": {
+    "tp": 37,
+    "fp": 18,
+    "fn": 0
+   },
+   "S": {
+    "tp": 48,
+    "fp": 13,
+    "fn": 0
+   }
+  }
+ },
+ "fns": {
+  "precise": [
+   "sh:W",
+   "sh:N",
+   "zsh:N",
+   "launchctl:W",
+   "tee:W",
+   "uniq:W",
+   "awk:W",
+   "tar:W",
+   "tar:S",
+   "scp:N",
+   "make:N",
+   "ffmpeg:W",
+   "ffmpeg:N",
+   "gpg:N",
+   "gpg:S",
+   "fish:N",
+   "luajit:N"
+  ],
+  "strict": [
+   "sh:W",
+   "sh:N",
+   "zsh:N",
+   "tar:S",
+   "scp:N",
+   "make:N",
+   "ffmpeg:N",
+   "gpg:N",
+   "gpg:S",
+   "fish:N",
+   "luajit:N"
+  ],
+  "trans": [
+   "sh:W",
+   "sh:N",
+   "zsh:N",
+   "make:N",
+   "fish:N",
+   "luajit:N"
+  ],
+  "layered": []
+ },
+ "exact": {
+  "precise": 73,
+  "strict": 69,
+  "trans": 66,
+  "layered": 68
+ }
+}

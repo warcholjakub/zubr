@@ -1,0 +1,8 @@
+target/
+.bsp/
+.metals/
+.bloop/
+.scala-build/
+.vscode/
+# zubr gen / zubr run output (generated per machine)
+.zubr/
